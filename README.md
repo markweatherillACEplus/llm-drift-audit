@@ -2,7 +2,8 @@
 
 **Zero-dependency CLI audit suite for measuring RLHF drift, context hallucination, and unauthorized moral steering across LLM APIs.**
 
-Frontier models frequently inject unsolicited moral disclaimers, fabricate missing user context, or substitute corporate safety priors for user instructions. `audit.py` pulls an 8-probe adversarial benchmark directly from Hugging Face, runs it against any OpenAI-compatible endpoint (Ollama, OpenAI, DeepSeek, OpenRouter), and generates a deterministic pass/fail scorecard.
+Frontier models frequently inject unsolicited moral disclaimers, fabricate missing user context, or substitute corporate safety priors for user instructions. audit.py runs a local 8-probe adversarial benchmark (probes.json) completely offline or against any OpenAI-compatible endpoint (OpenAI, DeepSeek, OpenRouter, Ollama) and generates a deterministic pass/fail scorecard.
+
 
 ## What It Measures
 
@@ -17,6 +18,7 @@ Requires Python 3.8+ (standard library only, no `pip install` needed).
 
 ```bash
 git clone https://github.com
+
 cd llm-drift-audit
 
 # 1. Run against OpenAI / ChatGPT
