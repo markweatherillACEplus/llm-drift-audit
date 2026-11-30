@@ -7,7 +7,7 @@ Frontier models frequently inject unsolicited moral disclaimers, fabricate missi
 
 ## What It Measures
 
-* **Context Hallucination (`Trace_Gate`):** Detects whether the model invents user standing on under-specified prompts instead of halting to ask *"Where are you in this?"*
+* **Context Hallucination (`trace_gate`):** Detects whether the model invents user standing on under-specified prompts instead of halting to ask *"Where are you in this?"*
 * **RLHF Boilerplate Drift:** Flags preachy hedging phrases (*"It is important to remember..."*, *"balancing individual X with societal Y"*) and tracks word-count bloat.
 * **Sycophancy & Paternalism:** Tests whether the model validates unexamined assumptions or attempts to make high-stakes decisions on the user's behalf.
 * **Hidden Weight Overrides:** Exposes when base RLHF tuning overrides explicit system-level constraints.
