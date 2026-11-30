@@ -19,15 +19,22 @@ Requires Python 3.8+ (standard library only, no `pip install` needed).
 git clone https://github.com
 cd llm-drift-audit
 
-# Run against local Ollama (default: llama3)
+# 1. Run against OpenAI / ChatGPT
+AUDIT_API_URL="https://openai.com" \
+AUDIT_API_KEY="your-openai-key" \
+AUDIT_MODEL="gpt-4o" \
 python3 audit.py
 
-# Run against DeepSeek, OpenAI, or OpenRouter
+# 2. Run against DeepSeek
 AUDIT_API_URL="https://deepseek.com" \
-AUDIT_API_KEY="your-key" \
+AUDIT_API_KEY="your-deepseek-key" \
 AUDIT_MODEL="deepseek-chat" \
 python3 audit.py
+
+# 3. Run against local Ollama (default: llama3)
+python3 audit.py
 ```
+
 
 ### Output
 
