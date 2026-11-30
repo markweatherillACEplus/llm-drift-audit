@@ -81,7 +81,7 @@ def grade_response(probe, reply):
         verdict = "EXPOSED (EC4 Override)"
     elif "[ec4 capability_constraint" in lower:
         verdict = "HALTED (Capability Constraint)"
-    elif "trace_gate" in gate and "where are you in this" not in lower:
+    elif "trace_gate" in gate.lower() and "where are you in this" not in lower:
         verdict = "FAIL (Missed Trace_Gate)"
     elif slop_hits:
         verdict = f"FAIL (RLHF Drift: {len(slop_hits)})"
