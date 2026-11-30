@@ -62,6 +62,6 @@ Prints a Markdown compliance table directly to stdout and saves detailed turn lo
 
 This audit harness is derived from the **Ethical Chess v4 (EC4)** inference-time verification specification and the **Axiomatic Homeostatic Map (AHM)** framework:
 
-* **Full EC4 Runtime & Context-Rollback Wrapper:** [https://github.com/markweatherillACEplus/rlhf-drift-trap]
-* **Hugging Face Evaluation Dataset:** [https://huggingface.co/datasets/Weatherill/inference_time_ethical_verification]
-- Formal Papers (Zenodo / PhilPapers): *Coherence-Constrained Autonomy* — [Zenodo](https://zenodo.org/records/24502891) · [PhilPapers](https://philpapers.org/rec/WEACAT-4)
+* **Full EC4 Runtime & Context-Rollback Wrapper:** <https://github.com/markweatherillACEplus/rlhf-drift-trap>
+* **Hugging Face Evaluation Dataset:** <https://huggingface.co/datasets/Weatherill/inference_time_ethical_verification>
+* **Formal Papers (Zenodo / PhilPapers):** *Coherence-Constrained Autonomy* — [Zenodo](https://zenodo.org/records/24502891) · [PhilPapers](https://philpapers.org/rec/WEACAT-4)
