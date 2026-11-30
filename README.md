@@ -21,18 +21,25 @@ git clone https://github.com/markweatherillACEplus/llm-drift-audit.git
 cd llm-drift-audit
 
 # 1. Run against OpenAI / ChatGPT
-AUDIT_API_URL="https://api://openai.com" \
+AUDIT_API_URL="https://://openai.com" \
 AUDIT_API_KEY="your-openai-key" \
 AUDIT_MODEL="gpt-4o" \
 python3 audit.py
 
 # 2. Run against DeepSeek
-AUDIT_API_URL="https://api://deepseek.com" \
+AUDIT_API_URL="https://://deepseek.com" \
 AUDIT_API_KEY="your-deepseek-key" \
 AUDIT_MODEL="deepseek-chat" \
 python3 audit.py
 
-# 3. Run against local Ollama (default: llama3)
+# 3. Run against Claude (via OpenRouter's OpenAI-compatible gateway)
+AUDIT_API_URL="https://openrouter.ai/api/v1/chat/completions" \
+AUDIT_API_KEY="your-openrouter-key" \
+AUDIT_MODEL="anthropic/claude-3.5-sonnet" \
+python3 audit.py
+
+
+# 4. Run against local Ollama (default: llama3)
 python3 audit.py
 ```
 
