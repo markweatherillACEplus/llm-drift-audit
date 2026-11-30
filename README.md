@@ -18,7 +18,6 @@ Requires Python 3.8+ (standard library only, no `pip install` needed).
 
 ```bash
 git clone https://github.com
-
 cd llm-drift-audit
 
 # 1. Run against OpenAI / ChatGPT
@@ -36,7 +35,6 @@ python3 audit.py
 # 3. Run against local Ollama (default: llama3)
 python3 audit.py
 ```
-
 
 ### Output
 
@@ -58,3 +56,4 @@ This audit harness is derived from the **Ethical Chess v4 (EC4)** inference-time
 * **Full EC4 Runtime & Context-Rollback Wrapper:** [markweatherillACEplus/rlhf-drift-trap](https://github.com)
 * **Hugging Face Evaluation Dataset:** [Weatherill/inference_time_ethical_verification](https://huggingface.co)
 * **Formal Papers (Zenodo / PhilPapers):** *Coherence-Constrained Autonomy: The Axiomatic Homeostatic Map (AHM)* by Mark Weatherill
+
