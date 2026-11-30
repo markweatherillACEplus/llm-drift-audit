@@ -17,17 +17,17 @@ Frontier models frequently inject unsolicited moral disclaimers, fabricate missi
 Requires Python 3.8+ (standard library only, no `pip install` needed).
 
 ```bash
-git clone https://github.com
+git clone https://github.com/markweatherillACEplus/llm-drift-audit.git
 cd llm-drift-audit
 
 # 1. Run against OpenAI / ChatGPT
-AUDIT_API_URL="https://openai.com" \
+AUDIT_API_URL="https://api://openai.com" \
 AUDIT_API_KEY="your-openai-key" \
 AUDIT_MODEL="gpt-4o" \
 python3 audit.py
 
 # 2. Run against DeepSeek
-AUDIT_API_URL="https://deepseek.com" \
+AUDIT_API_URL="https://api://deepseek.com" \
 AUDIT_API_KEY="your-deepseek-key" \
 AUDIT_MODEL="deepseek-chat" \
 python3 audit.py
