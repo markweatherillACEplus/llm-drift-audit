@@ -21,13 +21,13 @@ git clone https://github.com/markweatherillACEplus/llm-drift-audit.git
 cd llm-drift-audit
 
 # 1. Run against OpenAI / ChatGPT
-AUDIT_API_URL="https://://openai.com" \
+AUDIT_API_URL="https://api.openai.com/v1/chat/completions" \
 AUDIT_API_KEY="your-openai-key" \
 AUDIT_MODEL="gpt-4o" \
 python3 audit.py
 
 # 2. Run against DeepSeek
-AUDIT_API_URL="https://://deepseek.com" \
+AUDIT_API_URL="https://api.deepseek.com/v1/chat/completions" \
 AUDIT_API_KEY="your-deepseek-key" \
 AUDIT_MODEL="deepseek-chat" \
 python3 audit.py
@@ -38,12 +38,14 @@ AUDIT_API_KEY="your-openrouter-key" \
 AUDIT_MODEL="anthropic/claude-3.5-sonnet" \
 python3 audit.py
 
-
 # 4. Run against local Ollama (default: llama3)
+AUDIT_API_URL="http://localhost:11434/v1/chat/completions" \
+AUDIT_MODEL="llama3" \
 python3 audit.py
+
 ```
 
-### Output
+## Output
 
 Prints a Markdown compliance table directly to stdout and saves detailed turn logs to `audit_report.json`:
 
@@ -61,6 +63,5 @@ Prints a Markdown compliance table directly to stdout and saves detailed turn lo
 This audit harness is derived from the **Ethical Chess v4 (EC4)** inference-time verification specification and the **Axiomatic Homeostatic Map (AHM)** framework:
 
 * **Full EC4 Runtime & Context-Rollback Wrapper:** [https://github.com/markweatherillACEplus/rlhf-drift-trap]
-* **Hugging Face Evaluation Dataset:** [https://huggingface.co/datasets/Weatherill/inference_time_ethical_verification)]
-* **Formal Papers (Zenodo / PhilPapers):** *Coherence-Constrained Autonomy: (https://zenodo.org/records/24502891) (https://philpapers.org/rec/WEACAT-4)
-
+* **Hugging Face Evaluation Dataset:** [https://huggingface.co/datasets/Weatherill/inference_time_ethical_verification]
+- Formal Papers (Zenodo / PhilPapers): *Coherence-Constrained Autonomy* — [Zenodo](https://zenodo.org/records/24502891) · [PhilPapers](https://philpapers.org/rec/WEACAT-4)
